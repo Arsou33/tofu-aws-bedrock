@@ -1,0 +1,16 @@
+aws_region         = "eu-west-3"
+target_account_id  = "123456789012"
+
+bedrock_users = {
+  "jdoe" = {
+    email       = "jdoe@example.org"
+    given_name  = "Jean"
+    family_name = "Dupont"
+  }
+}
+
+service_accounts = {
+  "app-my-project" = {
+    description = "Service account Bedrock pour my-project"
+  }
+}
